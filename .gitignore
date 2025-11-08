@@ -1,0 +1,24 @@
+**/ai_detection_env/
+detect_license_model/datasets/License-Plate-Data/test/**
+detect_license_model/datasets/License-Plate-Data/train/**
+# Bỏ qua môi trường ảo
+env/
+venv/
+
+# Cache và file biên dịch
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cấu hình IDE/Editor
+.vscode/
+.idea/
+
+# File hệ thống
+.DS_Store
+Thumbs.db
+
+# File log và tạm
+*.log
+*.tmp

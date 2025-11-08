@@ -1,0 +1,5 @@
+names:
+  0: license_plate
+nc: 1
+train: C:\Users\ASUS\ai_detect\detect_license_model\datasets\License-Plate-Data\train
+val: C:\Users\ASUS\ai_detect\detect_license_model\datasets\License-Plate-Data\test
